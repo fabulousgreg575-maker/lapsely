@@ -379,6 +379,45 @@ footer a{color:#fff8f0}
   .hero:hover .hero-bg img,.pricing-section:hover .pricing-bg img,.mirror-stage:hover .main-img{transform:none}
   .mirror-stage .mirror-img{transform:scaleX(-1)}
 }
+
+.cta-wrap{display:inline-flex;flex-direction:column;align-items:center;gap:2px}.nav-refund{font-size:.66rem;line-height:1.15}.form-grid input,.app-panel input[type="text"],.app-panel input:not([type]){width:100%}.form-grid input[type="checkbox"]{width:26px}
+.refund-note{display:inline-flex;align-items:center;font-size:.9rem;font-weight:700;color:var(--muted)}
+.hero-copy .refund-note{color:#fdf3e2}
+.workflow-grid{grid-template-columns:repeat(3,1fr)}
+.price-grid{grid-template-columns:1.25fr 1fr 1fr}
+.price-grid .compare-card{grid-column:1/-1}
+.plan-card{border-radius:28px;padding:36px;background:var(--card);border:1px solid rgba(255,255,255,.9);box-shadow:inset 0 1px 0 #fff,var(--shadow)}
+.plan-card .amt{font-family:var(--serif);font-size:3.4rem;font-weight:500;line-height:1}
+.plan-card ul{margin:18px 0;padding:18px 0 0;border-top:1px solid var(--line);list-style:none;display:grid;gap:10px}
+.big-result{display:grid;grid-template-columns:repeat(4,1fr);gap:0;margin-top:26px;border:1px solid var(--line);border-radius:24px;background:var(--card);overflow:hidden;box-shadow:var(--shadow-sm)}
+.big-result>div{padding:24px}
+.big-result>div+div{border-left:1px solid var(--line)}
+.big-result .v{font-family:var(--serif);font-size:2.6rem;line-height:1;color:var(--accent)}
+.big-result .k{color:var(--muted);margin-top:8px}
+.big-result input{width:90px;display:inline-block;padding:4px 8px}
+.group-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:22px}
+.group-card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:22px;box-shadow:var(--shadow-sm)}
+.group-card .n{font-family:var(--serif);font-size:2.4rem;color:var(--accent);line-height:1}
+.app-shell{background:var(--card);border:1px solid var(--line);border-radius:28px;padding:32px;box-shadow:var(--shadow)}
+.app-grid{display:grid;grid-template-columns:1fr 1fr;gap:28px;margin-top:26px}
+.app-panel{border-top:2px solid var(--ink);padding-top:20px;min-width:0}
+.app-panel h3{font-family:var(--serif);font-size:1.6rem;font-weight:500;margin-bottom:12px}
+.tabs{display:flex;flex-wrap:wrap;gap:8px;margin-top:20px}
+.tab{border:1px solid var(--line);background:var(--wash2);border-radius:999px;padding:9px 16px;font-weight:700;cursor:pointer}
+.tab[aria-selected="true"]{background:var(--ink);color:#fff8f0}
+.money-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:14px;margin-top:18px}
+.money-grid>div{background:var(--wash2);border-radius:16px;padding:18px}
+.money-grid .v{font-size:1.7rem;font-weight:700}
+.paid-badge{display:inline-block;border-radius:999px;padding:8px 16px;font-weight:700;background:var(--warn-wash);margin-top:16px}
+.paid-badge.yes{background:#e3ecd9;color:#33511f}
+.list-rows{display:grid;gap:12px;margin-top:14px}
+.list-row{border:1px solid var(--line);border-radius:14px;padding:14px 16px;background:#fff}
+.list-row .row{display:flex;gap:10px;flex-wrap:wrap;align-items:center;justify-content:space-between}
+.tag{display:inline-block;border-radius:999px;background:var(--wash);padding:2px 10px;font-size:.85rem;font-weight:700}
+.lock-note{background:var(--warn-wash);border-radius:16px;padding:18px;margin-top:18px}
+@media(max-width:980px){.price-grid,.app-grid{grid-template-columns:1fr}.big-result{grid-template-columns:1fr 1fr}.big-result>div:nth-child(3){border-left:none}.group-grid{grid-template-columns:1fr}.money-grid{grid-template-columns:1fr 1fr}.workflow-grid{grid-template-columns:1fr}}
+@media(max-width:900px){.nav-refund{font-size:.66rem;line-height:1.15;max-width:78px}}
+@media(max-width:560px){.big-result,.money-grid{grid-template-columns:1fr}.big-result>div+div{border-left:none;border-top:1px solid var(--line)}.app-shell{padding:22px 18px}}
 </style>
 </head>
 <body>
@@ -392,12 +431,12 @@ footer a{color:#fff8f0}
     <nav class="topnav" aria-label="Page">
       <a href="#count">Free count</a>
       <a href="#how">How it works</a>
-      <a href="#campaign">Messages</a>
+      <a href="#app">Clinic login</a><a href="#campaign">Messages</a>
       <a href="#tracker">Recovered</a>
       <a href="#trust">Why Lapsely</a>
       <a href="#pricing">Price</a>
       <a href="#export-help">Export help</a>
-      <a class="cta" href="#count">Free overdue count</a>
+      <span class="cta-wrap"><a class="cta" href="#count">Free overdue count</a><span class="refund-note nav-refund">First-Month Refund Promise</span></span>
     </nav>
   </div>
 </header>
@@ -409,11 +448,11 @@ footer a{color:#fff8f0}
   <div class="wrap">
     <div class="hero-copy glass-dark">
       <p class="offer-name"><strong>Lapsely for independent clinics</strong> · First lapsed list counted within 24 hours</p>
-      <h1>Bring back the pets who stopped coming.</h1>
+      <h1>How much is your overdue patient list worth? Find out in minutes, free.</h1>
       <p class="lede">Fill quiet appointment slots with clients you already have. No ads. No new app for pet owners. We find who is overdue, clean the list, and write the messages. You approve before anything sends.</p>
       <div class="hero-actions">
-        <a class="btn" href="#count">See how many are overdue. Free.</a>
-        <a class="btn on-glass" href="#pricing">See the price</a>
+        <a class="btn" href="#count">See how many are overdue. Free.</a><span class="refund-note">First-Month Refund Promise</span>
+        <a class="btn on-glass" href="#pricing">See the price</a><span class="refund-note">First-Month Refund Promise</span>
       </div>
       <p class="price-line"><strong>$127/month</strong> per location. Flat. Published here. First-Month Refund Promise. Cancel anytime.</p>
       <ul class="hero-points">
@@ -475,7 +514,7 @@ footer a{color:#fff8f0}
               <option value="24">24 months or more</option>
             </select>
           </label>
-          <button class="btn" id="runBtn" type="button">Count my lapsed patients</button>
+          <button class="btn" id="runBtn" type="button" data-track="Count button">Count my lapsed patients</button><span class="refund-note">First-Month Refund Promise if you join</span>
         </div>
       </div>
     </div>
@@ -524,15 +563,12 @@ footer a{color:#fff8f0}
 <section class="block" id="how">
   <div class="wrap">
     <div class="section-head">
-      <h2>One clear workflow, from export to recovered visit.</h2>
-      <p>Lapsely does one job: lapsed patient recall. The workflow below is the product, end to end.</p>
+      <h2>Three steps. That is all.</h2><p>Export. See your number. Approve and send.</p>
     </div>
     <div class="workflow-grid">
-      <div class="step-card"><span class="no">01</span><h3>Export</h3><p>Export one patient list CSV from your practice system.</p><div class="step-ui"><div class="row"><span>Patient list</span><span class="pill">CSV</span></div><div class="row"><span>Last visit date</span><span class="pill">Required</span></div></div></div>
-      <div class="step-card"><span class="no">02</span><h3>Clean</h3><p>Deceased, inactive, duplicate and opted-out rows are removed, with a suppression report.</p><div class="step-ui"><div class="row"><span>Cleaning report</span><span class="pill">Included</span></div><div class="row"><span>Reasons shown</span><span class="pill">Every row</span></div></div></div>
-      <div class="step-card"><span class="no">03</span><h3>Approve</h3><p>Review and edit the three-message pack. Nothing sends without clinic approval.</p><div class="step-ui"><div class="row"><span>Message pack</span><span class="pill">3 messages</span></div><div class="row"><span>Approval gate</span><span class="pill">Always on</span></div></div></div>
-      <div class="step-card"><span class="no">04</span><h3>Bring back</h3><p>Invite families back in capped daily batches your front desk can handle.</p><div class="step-ui"><div class="row"><span>Daily batch cap</span><span class="pill">You set it</span></div><div class="row"><span>Touches per client</span><span class="pill">Up to 3</span></div></div></div>
-      <div class="step-card"><span class="no">05</span><h3>Track</h3><p>Log recovered visits and revenue. See the return against the $127 monthly plan.</p><div class="step-ui"><div class="row"><span>Recovered visits</span><span class="pill">Logged</span></div><div class="row"><span>Monthly list refresh</span><span class="pill">Included</span></div></div></div>
+      <div class="step-card"><span class="no">01</span><h3>Export</h3><p>Export one patient list CSV from your practice system. A dates-only file works for the free count.</p><div class="step-ui"><div class="row"><span>Patient list</span><span class="pill">CSV</span></div></div></div>
+      <div class="step-card"><span class="no">02</span><h3>See your number</h3><p>See overdue pets, grouped by value, with estimated returns and dollars. The file stays in your browser.</p><div class="step-ui"><div class="row"><span>Free count</span><span class="pill">Minutes</span></div></div></div>
+      <div class="step-card"><span class="no">03</span><h3>Approve and send</h3><p>Pick a group. Edit the messages. Tick &ldquo;I approve.&rdquo; Nothing sends without your approval.</p><div class="step-ui"><div class="row"><span>Approval gate</span><span class="pill">Always on</span></div></div></div>
     </div>
     <div class="systems-strip"><strong>Systems supported by CSV export:</strong><span class="sys-chip">AVImark</span><span class="sys-chip">Cornerstone</span><span class="sys-chip">ezyVet</span><span class="sys-chip">Shepherd</span><span class="sys-chip">Neo</span><span class="sys-chip">Digitail</span><span class="small">Step-by-step export guides are below.</span></div>
   </div>
@@ -551,6 +587,14 @@ footer a{color:#fff8f0}
       <span class="of" id="bigOf">lapsed patients found</span>
     </div>
 
+    <div class="big-result" aria-label="Estimated value">
+      <div><div class="v num" id="brPets">0</div><div class="k">overdue pets</div></div>
+      <div><div class="v num" id="brReturns">0</div><div class="k">estimated returns at <input type="number" id="brRate" min="1" max="100" value="10" aria-label="Estimated return percent"> % <span class="small">(edit this)</span></div></div>
+      <div><div class="v num" id="brDollars">$0</div><div class="k">estimated dollars, at your average visit value below</div></div>
+      <div><div class="v num">$127</div><div class="k"><strong>Lapsely costs $127/month.</strong><br>First-Month Refund Promise.</div></div>
+    </div>
+    <h3 style="margin-top:30px">Your groups, ranked by estimated value</h3>
+    <div class="group-grid" id="groupGrid"></div>
     <div class="verdict" id="verdict"></div>
 
     <div class="stat-grid">
@@ -571,8 +615,8 @@ footer a{color:#fff8f0}
       <div class="panel">
         <h3>What could come back? <span class="small">(estimate)</span></h3>
         <label class="field"><span>Your average visit value ($)</span>
-          <input type="number" id="avgVisit" min="0" step="5" placeholder="Enter your average visit value">
-          <span class="hint">Your number, not ours. Change it to match your clinic.</span>
+          <input type="number" id="avgVisit" min="0" step="5" value="200" placeholder="Enter your average visit value">
+          <span class="hint">$200 is a starting guess. Change it to match your clinic.</span>
         </label>
         <label class="field" style="margin-top:14px"><span>Share who book a visit: <strong id="rateLabel">10%</strong></span>
           <input type="range" id="rateSlider" min="1" max="30" value="10" step="1">
@@ -650,6 +694,142 @@ footer a{color:#fff8f0}
       </div>
     </div>
   </div>
+</section>
+
+
+<!-- CLINIC APP -->
+<section class="block alt" id="app">
+ <div class="wrap">
+  <div class="section-head"><h2>Your clinic dashboard</h2>
+  <p>Sign up, pay with Whop, then unlock your dashboard. Upload names and emails here to run campaigns. The free count above never uploads your file.</p></div>
+  <div class="app-shell" style="margin-top:30px">
+   <div id="authBox">
+    <div class="tabs" role="tablist"><button class="tab" id="tabSignup" aria-selected="true" type="button">Sign up</button><button class="tab" id="tabLogin" aria-selected="false" type="button">Log in</button></div>
+    <form class="form-grid" id="signupForm" style="margin-top:22px;max-width:640px">
+      <label class="field"><span>Clinic name</span><input id="suClinic" required></label>
+      <label class="field"><span>Login email</span><input id="suEmail" type="email" required></label>
+      <label class="field"><span>Password</span><input id="suPass" type="password" required minlength="8" autocomplete="new-password"></label>
+      <label class="field"><span>Reply-to email</span><input id="suReply" type="email" required></label>
+      <label class="field"><span>Clinic postal address</span><input id="suPostal" required placeholder="Street, city, state, ZIP"></label>
+      <label class="approve" for="suDpa"><input type="checkbox" id="suDpa" required><span><strong>I accept the data processing agreement.</strong> Lapsely uses my clinic list only to run campaigns I approve. I can delete all my data at any time. <a href="#privacy">Read it</a>.</span></label>
+      <div class="btn-row"><button class="btn" type="submit">Create clinic account</button><span class="refund-note">First-Month Refund Promise</span></div>
+      <p class="status-line" id="authStatus" aria-live="polite"></p>
+    </form>
+    <form class="form-grid" id="loginForm" style="margin-top:22px;max-width:640px" hidden>
+      <label class="field"><span>Login email</span><input id="liEmail" type="email" required></label>
+      <label class="field"><span>Password</span><input id="liPass" type="password" required autocomplete="current-password"></label>
+      <div class="btn-row"><button class="btn" type="submit">Log in</button><span class="refund-note">First-Month Refund Promise</span></div>
+    </form>
+    <p class="small" style="margin-top:14px">On this static page, your account and clinic list are stored in this browser, for this clinic only. Use the same browser to see them again.</p>
+   </div>
+
+   <div id="dashBox" hidden>
+    <div class="row" style="display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;align-items:center">
+      <h3 id="dashTitle" style="font-family:var(--serif);font-size:1.9rem;font-weight:500">Clinic dashboard</h3>
+      <button class="btn ghost" id="logoutBtn" type="button">Log out</button>
+    </div>
+    <div class="lock-note" id="lockNote">
+      <h3>Unlock your dashboard</h3>
+      <p style="margin-top:8px">Whop handles payment. Pay, then enter the activation code we email you after Whop confirms your subscription is active.</p>
+      <div class="btn-row"><a class="btn" href="https://whop.com/checkout/plan_WKTaUfeVpGdSE/" target="_blank" rel="noopener" data-track="Start $127">Start $127/month on Whop</a><span class="refund-note">First-Month Refund Promise</span></div>
+      <form class="form-grid" id="activateForm" style="margin-top:16px;max-width:480px">
+        <label class="field"><span>Activation code</span><input id="actCode" placeholder="Code from Lapsely support"></label>
+        <button class="btn ghost" type="submit">Unlock dashboard</button>
+        <p class="status-line" id="actStatus" aria-live="polite"></p>
+      </form>
+    </div>
+
+    <div id="dashMain" hidden>
+     <div class="app-panel"><h3>Money dashboard, this month</h3>
+       <div class="money-grid">
+         <div><div class="v num" id="mSent">0</div><div class="small">emails sent</div></div>
+         <div><div class="v num" id="mQueued">0</div><div class="small">emails queued</div></div>
+         <div><div class="v num" id="mReplies">0</div><div class="small">replies</div></div>
+         <div><div class="v num" id="mBooked">0</div><div class="small">booked visits</div></div>
+         <div><div class="v num" id="mRevenue">$0</div><div class="small">recovered revenue</div></div>
+       </div>
+       <p class="roi-line" id="mReturn"></p><span class="paid-badge" id="mPaid">Not yet</span>
+     </div>
+
+     <div class="app-grid">
+      <div class="app-panel"><h3>1. Upload your clinic list</h3>
+        <p class="small">CSV with pet, owner, email, last visit. Due date, status, birth date or age help grouping. Stored in this browser for your clinic only.</p>
+        <div class="btn-row"><button class="btn" id="acctPickBtn" type="button">Choose clinic CSV</button><span class="refund-note">First-Month Refund Promise</span></div>
+        <input type="file" id="acctFile" accept=".csv,text/csv" hidden>
+        <div id="acctReport" style="margin-top:16px"></div>
+        <div class="group-grid" id="acctGroups" style="grid-template-columns:1fr"></div>
+      </div>
+
+      <div class="app-panel"><h3>Sending settings</h3>
+        <div class="lock-note" style="margin-top:0"><strong>Sending is not live yet on this page.</strong> Approved campaigns are queued with the exact preview, unsubscribe link and postal footer. Sending activates when a Resend or Postmark key and a verified sending domain are connected. Nothing is faked as sent.</div>
+        <form class="form-grid" id="settingsForm" style="margin-top:16px">
+          <label class="field"><span>Clinic name</span><input id="setClinic"></label>
+          <label class="field"><span>Reply-to email</span><input id="setReply" type="email"></label>
+          <label class="field"><span>Postal address</span><input id="setPostal"></label>
+          <label class="field"><span>Sending service</span><select id="setProvider"><option>Resend</option><option>Postmark</option></select></label>
+          <label class="field"><span>Verified sending domain (if you have one)</span><input id="setDomain" placeholder="mail.yourclinic.com"><span class="hint">No domain? Mail will use a Lapsely domain, your clinic name, and your reply-to.</span></label>
+          <label class="field"><span>Resend / Postmark API key</span><input id="setKey" type="password" autocomplete="off"><span class="hint">Not stored on this page. It is connected in the sending service setup.</span></label>
+          <label class="field"><span>Daily send cap</span><input id="setCap" type="number" min="1" max="1000" value="50"><span class="hint">Sends spread across the day. Default 50.</span></label>
+          <button class="btn ghost" type="submit">Save settings</button>
+          <p class="status-line" id="settingsStatus" aria-live="polite"></p>
+        </form>
+      </div>
+     </div>
+
+     <div class="app-panel" style="margin-top:30px"><h3>2. Build a campaign</h3>
+       <div class="campaign-controls" style="margin-top:10px">
+         <label class="field"><span>Pick a group</span><select id="campGroup"><option value="lapsed">14+ months overdue</option><option value="due">Vaccines or due dates overdue</option><option value="senior">Senior checkup</option></select></label>
+         <label class="field"><span>Message pack</span><select id="campPack"><option value="lapsed">Lapsed pack</option><option value="due">Vaccine due pack</option><option value="senior">Senior checkup pack</option></select><span class="hint">Merge fields: {pet}, {clinic}, {months}.</span></label>
+         <label class="field"><span>Average visit value ($)</span><input id="campAvg" type="number" min="0" value="200"></label>
+       </div>
+       <p class="small" style="margin-top:10px">Sequence: day 0, day 7, day 21. No more than 3 touches per client. Edit every word below.</p>
+       <div class="msg-grid" id="campMsgs"></div>
+       <div class="preview" id="campPreview" aria-live="polite"></div>
+       <label class="approve" for="campApprove"><input type="checkbox" id="campApprove"><span><strong>I approve.</strong> I read every word. Queue this campaign for my clinic.</span></label>
+       <div class="btn-row"><button class="btn" id="queueBtn" type="button" disabled>Approve and queue campaign</button><span class="refund-note">First-Month Refund Promise</span></div>
+       <p class="status-line" id="queueStatus">Tick &ldquo;I approve&rdquo; first. Nothing queues without it.</p>
+       <h3 style="margin-top:26px">Your campaigns</h3><div class="list-rows" id="campaignList"></div>
+     </div>
+
+     <div class="app-grid">
+      <div class="app-panel"><h3>Reply inbox</h3>
+        <p class="small">Replies also forward to your reply-to email once sending is connected. Paste a reply here to tag it and log a booking.</p>
+        <form class="form-grid" id="replyForm" style="margin-top:14px">
+          <label class="field"><span>Pet / client</span><input id="repPet" required></label>
+          <label class="field"><span>Client email</span><input id="repEmail" type="email"></label>
+          <label class="field"><span>Reply text</span><textarea id="repText" rows="3" required></textarea></label>
+          <button class="btn ghost" type="submit">Add reply</button>
+        </form>
+        <div class="list-rows" id="replyList"></div>
+      </div>
+      <div class="app-panel"><h3>Suppression list</h3>
+        <p class="small">These addresses can never be emailed again. Unsubscribes, bounces and STOP replies go here.</p>
+        <form class="form-grid" id="suppForm" style="margin-top:14px">
+          <label class="field"><span>Email to suppress</span><input id="suppEmail" type="email" required></label>
+          <label class="field"><span>Reason</span><select id="suppReason"><option>Unsubscribed</option><option>Bounced</option><option>Replied STOP</option></select></label>
+          <button class="btn ghost" type="submit">Add to suppression list</button>
+        </form>
+        <div class="list-rows" id="suppList"></div>
+        <h3 style="margin-top:28px">Text message drafts</h3>
+        <p class="small"><strong>Drafts only. Lapsely does not send texts.</strong> Only text clients who gave written consent. Include STOP opt-out.</p>
+        <label class="field" style="margin-top:10px"><span>SMS draft</span><textarea id="smsDraft" rows="3">Hi, this is {clinic}. {pet} is due for a check-up. Reply YES to book. Reply STOP to opt out.</textarea></label>
+        <div class="btn-row"><button class="btn ghost" id="copySmsBtn" type="button">Copy SMS draft</button></div>
+      </div>
+     </div>
+
+     <div class="app-grid">
+      <div class="app-panel"><h3>Event log</h3><div class="list-rows" id="eventList"></div></div>
+      <div class="app-panel"><h3>Your data</h3>
+        <p class="small">Delete your account, clinic list, campaigns, replies and logs from this browser. This cannot be undone.</p>
+        <div class="btn-row"><button class="btn" id="deleteAllBtn" type="button">Delete all my data</button></div>
+        <p class="status-line" id="deleteStatus" aria-live="polite"></p>
+        <p class="small" style="margin-top:10px"><a href="#privacy">Privacy policy and data processing agreement</a></p>
+      </div>
+     </div>
+    </div>
+   </div>
+  </div>
+ </div>
 </section>
 
 <!-- CAMPAIGN -->
@@ -763,7 +943,7 @@ footer a{color:#fff8f0}
         <p>Start with the free count. Then send the contact form below or start the Clinic Plan at checkout.</p>
         <p>Your first lapsed list is counted within 24 hours. Export guidance covers AVImark, Cornerstone, ezyVet and Shepherd.</p>
         <p>Every plan includes the cleaned list, suppression report, three-message pack, monthly list refresh and recovered-visit tracking.</p>
-        <a class="btn" href="#count">Run the free overdue count</a>
+        <a class="btn" href="#count">Run the free overdue count</a><span class="refund-note" style="margin-left:10px">First-Month Refund Promise</span>
       </div>
     </div>
   </div>
@@ -796,13 +976,33 @@ footer a{color:#fff8f0}
         <p class="scarcity-line"><strong>Support included.</strong> Email support with a reply within one business day.</p>
         <p class="verdict warn" style="margin-top:16px"><strong>Start with your number.</strong> Run the free count first, then choose the start date that fits your schedule. The monthly refresh keeps new lapsed patients coming into the workflow.</p>
         <div class="btn-row">
-          <a class="btn" href="https://whop.com/checkout/plan_WKTaUfeVpGdSE/" target="_blank" rel="noopener">Start Clinic Plan, $127/month</a>
+          <a class="btn" href="https://whop.com/checkout/plan_WKTaUfeVpGdSE/" target="_blank" rel="noopener" data-track="Start $127">Start $127/month</a><span class="refund-note" style="color:#fdf3e2">First-Month Refund Promise</span>
           <a class="btn ghost" href="#count">Run my free count first</a>
         </div>
         <p class="small" style="margin-top:12px">Cancel anytime by email. No call. No lock in. Checkout is handled by Whop.</p>
         <p class="small" style="margin-top:8px">Questions first? Email us at <a href="mailto:fabulousgreg575@gmail.com" style="color:#fff8f0">fabulousgreg575@gmail.com</a></p>
       </div>
 
+      <div class="plan-card" id="done-for-you">
+        <p class="small" style="font-weight:700">Done-for-you</p>
+        <p style="margin-top:10px"><span class="amt">$297</span> <span class="small">/ month, per location</span></p>
+        <ul><li>We write the messages.</li><li>We manage replies.</li><li>You approve before anything sends.</li></ul>
+        <p><strong>If it doesn't bring back enough visits to cover the fee, that month is free.</strong></p>
+        <p class="small" style="margin-top:8px">Pilot terms, in a written agreement.</p>
+        <form class="form-grid" id="dfyForm" style="margin-top:18px">
+          <label class="field"><span>Clinic name</span><input type="text" id="dfyClinic" required></label>
+          <label class="field"><span>Your email</span><input type="email" id="dfyEmail" required></label>
+          <label class="field"><span>What do you need?</span><textarea id="dfyNote" rows="3"></textarea></label>
+          <div class="btn-row" style="margin-top:0"><button class="btn" type="submit" data-track="Request Done-for-you">Request Done-for-you</button><span class="refund-note">First-Month Refund Promise · Pilot terms in writing</span></div>
+          <p class="status-line" id="dfyStatus" aria-live="polite"></p>
+        </form>
+      </div>
+      <div class="plan-card">
+        <p class="small" style="font-weight:700">Multi-location</p>
+        <p style="margin-top:10px"><span class="amt" style="font-size:2.4rem">Contact us</span></p>
+        <ul><li>More than one location.</li><li>One list per location.</li><li>Price set in writing first.</li></ul>
+        <div class="btn-row"><a class="btn ghost" href="mailto:fabulousgreg575@gmail.com?subject=Lapsely%20multi-location">Contact us</a><span class="refund-note">First-Month Refund Promise</span></div>
+      </div>
       <div class="compare-card">
         <h3>Pay for pets back, not a big suite</h3>
         <p class="small" style="margin:6px 0 12px">Published prices read on 15 Dec 2026. These are bigger tools that do more than recall, phones, apps, booking. Lapsely covers the recall workflow at one published price. Check each price before you buy; prices change. We are not affiliated with any of them.</p>
@@ -835,7 +1035,7 @@ footer a{color:#fff8f0}
         </label>
         <p class="small" id="fCountLine">Run the free count and your lapsed number will be added here.</p>
         <div class="btn-row" style="margin-top:0">
-          <button class="btn" type="submit">Email us to start onboarding</button>
+          <button class="btn" type="submit">Email us to start onboarding</button><span class="refund-note">First-Month Refund Promise</span>
           <button class="btn ghost" id="copyOnboardingBtn" type="button" hidden>Copy summary to send</button>
         </div>
         <p class="status-line" id="onboardingStatus" aria-live="polite"></p>
@@ -898,39 +1098,41 @@ footer a{color:#fff8f0}
   </div>
 </section>
 
+
+<section class="block" id="autosync"><div class="wrap">
+ <div class="section-head"><h2>Coming soon: connect AVImark, Cornerstone, ezyVet, Shepherd</h2>
+ <p>Auto-sync is not built yet. CSV export works today. Tell us your email and we will write when auto-sync is ready.</p></div>
+ <form class="form-grid" id="syncForm" style="margin-top:24px;max-width:560px">
+   <label class="field"><span>Your email</span><input id="syncEmail" type="email" required></label>
+   <div class="btn-row"><button class="btn" type="submit">Tell me when it's ready</button><span class="refund-note">First-Month Refund Promise</span></div>
+   <p class="status-line" id="syncStatus" aria-live="polite"></p>
+ </form>
+</div></section>
+
+<section class="block alt" id="privacy"><div class="wrap">
+ <div class="section-head"><h2>Privacy policy</h2><p>Plain words. Short sentences.</p></div>
+ <div class="why-grid">
+  <div class="obstacle"><h3>Free count</h3><p>Your CSV stays in your browser. It is not uploaded. Dates-only files work.</p></div>
+  <div class="obstacle"><h3>Clinic account</h3><p>Lists you upload in your account are stored for your clinic only. On this static page, that storage is this browser. Do not use a shared computer for client lists.</p></div>
+  <div class="obstacle"><h3>Use</h3><p>Your list is used only for campaigns you approve. It is never sold. Deceased, inactive, duplicate and opted-out rows are removed.</p></div>
+  <div class="obstacle"><h3>Opt-outs</h3><p>Every email has an unsubscribe link and your postal address. Unsubscribes, bounces and STOP replies go on a suppression list. They are never emailed again.</p></div>
+  <div class="obstacle"><h3>Delete</h3><p>Use &ldquo;Delete all my data&rdquo; in your dashboard. Or email <a href="mailto:fabulousgreg575@gmail.com">fabulousgreg575@gmail.com</a>.</p></div>
+  <div class="obstacle"><h3>Contact</h3><p>Questions: <a href="mailto:fabulousgreg575@gmail.com">fabulousgreg575@gmail.com</a>. Replies within one business day.</p></div>
+ </div>
+ <h2 style="margin-top:44px;font-size:clamp(1.8rem,3vw,2.5rem)">Data processing agreement</h2>
+ <p style="margin-top:14px;max-width:68ch">Your clinic owns its client list. Lapsely processes it only on your instructions: clean it, group it, and queue or send campaigns you approve. Lapsely keeps each clinic's data separate, suppresses opt-outs, and deletes data when you use the delete control or ask by email. You confirm you may contact the clients on your list and that your postal address and reply-to email are correct. You accept this agreement at sign-up.</p>
+</div></section>
+
 <!-- FAQ -->
 <section class="block alt" id="faq">
   <div class="wrap">
     <div class="section-head"><h2>Questions, answered</h2></div>
     <div class="faq">
-      <details>
-        <summary>Our practice system already sends reminders. Why this?</summary>
-        <p>Keep those reminders, they cover pets who are due soon. This tool only targets patients who fell out of that flow: no visit in 14 months or more. The free count shows if anyone is left. The count shows exactly how many patients sit outside that flow.</p>
-      </details>
-      <details>
-        <summary>Is my client data safe?</summary>
-        <p>The count runs in your browser. Your file is never uploaded, and a dates-only file works, no names or contacts needed. Counts and visits you log are saved on this device only, and the delete button above clears them. For a paid campaign, contact details move only under written terms, with consent and opt-out checks first.</p>
-      </details>
-      <details>
-        <summary>How much staff time does this take?</summary>
-        <p>One export from your system, using the steps above, then drop the file in. First time may need a manager login. After that, you read three short messages and tick one box. Batches are capped per day so replies do not swamp the front desk. Email us for export support and receive a reply within one business day.</p>
-      </details>
-      <details>
-        <summary>How do I cancel?</summary>
-        <p>Cancel anytime, email us at <a href="mailto:fabulousgreg575@gmail.com">fabulousgreg575@gmail.com</a> and we will cancel it. No call, no retention script, no lock in. First-Month Refund Promise: email us in your first month and we refund it. No forms. No call.</p>
-      </details>
-      <details>
-        <summary>What if my lapsed list is small?</summary>
-        <p>A small list works in one focused batch, and the monthly refresh adds patients as they cross the 14-month line. The free count gives your clinic the exact starting number for planning.</p>
-      </details>
-      <details>
-        <summary>Will this text my clients without permission?</summary>
-        <p>No. This page sends nothing. Before any paid campaign, consent and opt-out records are checked, every message carries a clear opt-out, deceased and duplicate rows are removed, and you approve the exact words. Anyone who opts out is suppressed and not contacted again.</p>
-      </details>
-      <details>
-        <summary>What happens after the first list is worked?</summary>
-        <p>Each month, new patients cross the 14-month line. The tool counts those newly lapsed patients and invites them back in small batches, so the list refills instead of running dry. Your recovered-visit log shows whether it still earns its keep.</p>
-      </details>
+      <details><summary>Our system already sends reminders. Why this?</summary><p>Keep them. They cover pets due soon. Lapsely finds pets gone 14 months or more.</p></details>
+      <details><summary>Is my client data safe?</summary><p>The free count runs in your browser. The file is not uploaded. A dates-only file works. Account uploads stay in your clinic account on this device. See the <a href="#privacy">privacy policy</a>.</p></details>
+      <details><summary>How much staff time does this take?</summary><p>One export. Then read the messages and tick approve. Daily batches are capped.</p></details>
+      <details><summary>How do I cancel?</summary><p>Email <a href="mailto:fabulousgreg575@gmail.com">fabulousgreg575@gmail.com</a>. Cancel anytime. First month refundable. No call.</p></details>
+      <details><summary>Will anything send without my approval?</summary><p>No. You review every word, preview it, and tick &ldquo;I approve&rdquo; first.</p></details>
     </div>
   </div>
 </section>
@@ -941,7 +1143,7 @@ footer a{color:#fff8f0}
     <p class="brand"><svg width="32" height="32" viewBox="0 0 40 40" aria-hidden="true"><path d="M29 9C22 3.5 9 5 6 15 3 25 10 35 20 35.5 30 36 36 29 34.5 20 33.5 13 27 9 21.5 11.5 16.5 13.7 15 20 18.5 23.5" fill="none" stroke="currentColor" stroke-width="4.2" stroke-linecap="round"/><circle cx="23.5" cy="25" r="3.6" fill="#e4572e"/></svg>Lapsely</p>
     <p>lapsely.online · Lapsed patient recall for independent veterinary clinics · Clinic Plan $127/month per location</p>
     <p>Contact: <a href="mailto:fabulousgreg575@gmail.com">fabulousgreg575@gmail.com</a> · Replies within one business day · Checkout handled by Whop</p>
-    <p>Privacy: the free count runs in your browser and your CSV is not uploaded. A dates-only file is supported. Deletion is available on request by email.</p>
+    <p>Privacy: the free count runs in your browser and your CSV is not uploaded. A dates-only file is supported. Deletion is available on request by email. <a href="#privacy">Privacy policy</a> · <a href="#app">Clinic login</a></p>
     <p>Terms: First-Month Refund Promise applies to the first month. Cancel anytime by email. Nothing sends without clinic approval. Deceased, inactive, duplicate and opted-out rows are suppressed.</p>
     <p>Industry statistic: AAHA and AVMA inactive client program, 2015 to 2016, linked above. Rival prices were read from the linked pages on 15 Dec 2026 and may have changed. Lapsely is not affiliated with PetDesk, AllyDVM, Otto, Vello, IDEXX or DaySmart.</p>
     <p>Estimates use numbers entered by your clinic.</p>
@@ -1005,7 +1207,10 @@ var FIELDS=[
  {key:"status",label:"Active / deceased status",syn:["status","patient status","active","deceased","alive"]},
  {key:"ownerName",label:"Owner name (optional)",syn:["owner name","client name","owner","client","customer"]},
  {key:"email",label:"Owner email (optional)",syn:["email","e-mail","client email","owner email"]},
- {key:"phone",label:"Owner phone (optional)",syn:["phone","mobile","cell","telephone","client phone","owner phone","sms"]}
+ {key:"phone",label:"Owner phone (optional)",syn:["phone","mobile","cell","telephone","client phone","owner phone","sms"]},
+ {key:"birthDate",label:"Birth date (for seniors)",syn:["birth date","date of birth","dob","born"]},
+ {key:"age",label:"Age in years (for seniors)",syn:["age years","age (years)","age","pet age"]},
+ {key:"optOut",label:"Opted out (optional)",syn:["opted out","opt out","unsubscribed","do not contact","email opt out"]}
 ];
 function autoMap(headers){
   var map={},used={};
@@ -1059,27 +1264,40 @@ function analyse(){
   if(map.lastVisit<0){err.textContent="Pick which column holds the last visit date, the count cannot run without it.";err.hidden=false;return;}
   err.hidden=true;
   var get=function(r,k){return map[k]>-1?(r[map[k]]||"").trim():"";};
-  var seen={},dup=0,dead=0,noDate=0,clean=[],duePassed=0;
+  var seen={},dup=0,dead=0,inactive=0,optedOut=0,noDate=0,clean=[],duePassed=0;
   state.rows.forEach(function(r){
     var pid=get(r,"patientId"),pet=get(r,"petName"),owner=get(r,"ownerName");
     var key=(pid||(pet+"|"+owner)).toLowerCase();
     if(key&&key!=="|"){ if(seen[key]){dup++;return;} seen[key]=true; }
     var status=get(r,"status").toLowerCase();
-    if(/deceased|dead|passed|inactive|archived|euthan/.test(status)){dead++;return;}
+    if(/deceased|dead|passed|euthan/.test(status)){dead++;return;}
+    if(/inactive|archived/.test(status)){inactive++;return;}
+    if(/opt|unsubscri|do not contact/.test(status)||/^(yes|y|true|1|opted out|unsubscribed)$/i.test(get(r,"optOut"))){optedOut++;return;}
     var lv=parseDate(get(r,"lastVisit"));
     if(!lv){noDate++;return;}
     var due=parseDate(get(r,"dueDate"));
     if(due&&due<now)duePassed++;
+    var bd=parseDate(get(r,"birthDate"));
+    var ageRaw=parseFloat(get(r,"age"));
+    var ageYears=bd?monthsBetween(bd,now)/12:(isNaN(ageRaw)?null:ageRaw);
     clean.push({id:pid,pet:pet||"(no name in file)",species:get(r,"species"),
-      lastVisit:lv,due:due,months:monthsBetween(lv,now),owner:owner,
+      lastVisit:lv,due:due,months:monthsBetween(lv,now),owner:owner,ageYears:ageYears,
       email:get(r,"email"),phone:get(r,"phone")});
   });
   var lapsed=clean.filter(function(p){return p.months>=T;})
     .sort(function(a,b){return b.months-a.months;});
   var noContact=lapsed.filter(function(p){return !p.email&&!p.phone;}).length;
   var hasContactCols=map.email>-1||map.phone>-1;
-  state.result={total:state.rows.length,clean:clean.length,lapsed:lapsed,duePassed:duePassed,
-    dup:dup,dead:dead,noDate:noDate,noContact:noContact,hasContactCols:hasContactCols,T:T};
+  var now2=new Date();
+  var groups=[
+    {key:"lapsed",label:"14+ months overdue",pets:clean.filter(function(x){return x.months>=14;})},
+    {key:"due",label:"Vaccines or due dates overdue",pets:clean.filter(function(x){return x.due&&x.due<now2;})},
+    {key:"senior",label:"Seniors (8+ years)",pets:clean.filter(function(x){return x.ageYears!=null&&x.ageYears>=8;}),
+     missing:!clean.some(function(x){return x.ageYears!=null;})}
+  ];
+  state.result={total:state.rows.length,clean:clean.length,cleanPets:clean,lapsed:lapsed,duePassed:duePassed,groups:groups,
+    dup:dup,dead:dead,inactive:inactive,optedOut:optedOut,noDate:noDate,noContact:noContact,hasContactCols:hasContactCols,T:T};
+  document.dispatchEvent(new CustomEvent("lapsely:count",{detail:{lapsed:lapsed.length}}));
   state.page=0;
   renderResults();
   saveHistory();
@@ -1125,7 +1343,9 @@ function renderResults(){
   requestAnimationFrame(function(){document.querySelectorAll(".bar-fill").forEach(function(el){el.style.width=el.dataset.w+"%";});});
 
   var rows=[
-    ["Deceased / inactive",r.dead,"Status said deceased, inactive or similar. Never contacted."],
+    ["Deceased",r.dead,"Status said deceased. Never contacted."],
+    ["Inactive",r.inactive||0,"Status said inactive or archived. Never contacted."],
+    ["Opted out",r.optedOut||0,"Opted out or do not contact. Never contacted."],
     ["Duplicates",r.dup,"Same patient ID (or pet + owner) seen more than once. Kept one."],
     ["Missing or unreadable last-visit date",r.noDate,"No date means no safe count. Left out, not guessed."],
     ["Lapsed with no contact on file",r.hasContactCols?r.noContact:", ",
@@ -1166,7 +1386,22 @@ function updateEstimate(){
   if(!state.result)return;
   var avg=Math.max(0,+$("avgVisit").value||0),rate=+$("rateSlider").value;
   $("rateLabel").textContent=rate+"%";
-  if(!avg){$("estOut").innerHTML="Enter your average visit value to see the estimate for your clinic.";return;}
+  if($("brRate")&&+$("brRate").value!==rate)$("brRate").value=rate;
+  var overdue=state.result.groups?state.result.groups[0].pets.length:state.result.lapsed.length;
+  var estReturns=overdue*rate/100;
+  if($("brPets")){$("brPets").textContent=overdue.toLocaleString();
+    $("brReturns").textContent=(Math.round(estReturns*10)/10).toLocaleString();
+    $("brDollars").textContent=avg?money(estReturns*avg):"—";}
+  if($("groupGrid")&&state.result.groups){
+    var ranked=state.result.groups.slice().sort(function(a,b){return b.pets.length-a.pets.length;});
+    $("groupGrid").innerHTML=ranked.map(function(g){
+      var gr=g.pets.length*rate/100;
+      return '<div class="group-card"><div class="n num">'+g.pets.length.toLocaleString()+'</div><h3 style="margin-top:8px">'+esc(g.label)+'</h3><p class="small" style="margin-top:6px">'+
+        (g.missing?"No age or birth date in this file. Add it to see seniors.":
+        "About "+(Math.round(gr*10)/10).toLocaleString()+" estimated returns · <strong>"+(avg?money(gr*avg):"enter average visit value")+"</strong> estimated dollars")+"</p></div>";
+    }).join("");
+  }
+  if(!avg){$("estOut").innerHTML="Enter your average visit value to see estimated dollars. Lapsely costs $127/month.";return;}
   var visits=Math.round(state.result.lapsed.length*rate/100);
   var rev=visits*avg;
   $("estOut").innerHTML="At "+rate+"%, about <strong>"+visits.toLocaleString()+" visits</strong> could book, worth about <strong>"+money(rev)+"</strong> at your average. That is <strong>"+(rev/127).toFixed(1)+"×</strong> one month of the Clinic Plan."+' <span class="small">Estimate only, using your numbers.</span>';
@@ -1318,6 +1553,7 @@ $("prevPage").addEventListener("click",function(){if(state.page>0){state.page--;
 $("nextPage").addEventListener("click",function(){state.page++;applySearch();});
 $("avgVisit").addEventListener("input",updateEstimate);
 $("rateSlider").addEventListener("input",updateEstimate);
+document.addEventListener("input",function(e){if(e.target&&e.target.id==="brRate"){var v=Math.max(1,Math.min(30,+$("brRate").value||10));$("rateSlider").value=v;updateEstimate();}});
 $("exportBtn").addEventListener("click",function(){
   if(!state.result)return;
   var rows=[["Patient ID","Pet Name","Species","Last Visit","Months Gone","Due Date","Owner Name","Email","Phone"]];
@@ -1360,7 +1596,7 @@ $("visitForm").addEventListener("submit",function(e){
   e.preventDefault();
   var visits=lsGet(LS.visits,[]);
   visits.unshift({date:$("vDate").value,pet:$("vPet").value.trim(),revenue:+$("vRevenue").value||0});
-  lsSet(LS.visits,visits); renderVisits();
+  lsSet(LS.visits,visits); renderVisits(); document.dispatchEvent(new CustomEvent("lapsely:booked",{detail:{revenue:+$("vRevenue").value||0}}));
   $("vPet").value="";$("vRevenue").value="";
   toast("Visit logged.");
 });
@@ -1409,6 +1645,316 @@ if(savedOnboarding){
   $("copyOnboardingBtn").hidden=false;
   $("onboardingStatus").textContent="Saved on this device. Press \"Email us to start onboarding\" and your email app will open with the message ready to send.";
 }
+})();
+</script>
+<script>
+(function(){
+"use strict";
+var $=function(id){return document.getElementById(id);};
+function esc(s){return String(s==null?"":s).replace(/[&<>"']/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c];});}
+function money(n){return "$"+Math.round(n).toLocaleString("en-US");}
+function get(k,f){try{var v=localStorage.getItem(k);return v?JSON.parse(v):f;}catch(e){return f;}}
+function set(k,v){try{localStorage.setItem(k,JSON.stringify(v));}catch(e){}}
+var AK="lapsely_accounts_v1",SK="lapsely_session",EK="lapsely_events";
+function accounts(){return get(AK,{});}
+function saveAcct(a){var all=accounts();all[a.email]=a;set(AK,all);}
+function me(){var e=get(SK,null);return e?accounts()[e]||null:null;}
+function hash(s){var h=5381;for(var i=0;i<s.length;i++)h=((h<<5)+h+s.charCodeAt(i))>>>0;return "h"+h.toString(36);}
+function logEvent(name,detail){
+  var a=me(),ev={name:name,detail:detail||"",at:new Date().toISOString()};
+  if(a){a.events=a.events||[];a.events.unshift(ev);saveAcct(a);}
+  var g=get(EK,[]);g.unshift(ev);set(EK,g.slice(0,100));
+  if(a)renderEvents(a);
+}
+document.addEventListener("click",function(e){
+  var t=e.target.closest?e.target.closest("[data-track]"):null;
+  if(t)logEvent(t.getAttribute("data-track"));
+});
+document.addEventListener("lapsely:count",function(){logEvent("Count button");});
+document.addEventListener("lapsely:booked",function(){logEvent("visit booked");});
+
+/* auth tabs */
+function tab(signup){$("signupForm").hidden=!signup;$("loginForm").hidden=signup;
+  $("tabSignup").setAttribute("aria-selected",signup);$("tabLogin").setAttribute("aria-selected",!signup);}
+$("tabSignup").addEventListener("click",function(){tab(true);});
+$("tabLogin").addEventListener("click",function(){tab(false);});
+$("signupForm").addEventListener("submit",function(e){e.preventDefault();
+  if(!$("suDpa").checked){$("authStatus").textContent="Tick the data processing agreement first.";return;}
+  var email=$("suEmail").value.trim().toLowerCase(),all=accounts();
+  if(all[email]){$("authStatus").textContent="That email already has an account. Log in.";tab(false);return;}
+  var a={clinic:$("suClinic").value.trim(),email:email,pass:hash($("suPass").value),
+    reply:$("suReply").value.trim(),postal:$("suPostal").value.trim(),active:false,dpa:true,
+    settings:{provider:"Resend",domain:"",cap:50},patients:[],report:null,campaigns:[],
+    replies:[],suppression:[],visits:[],events:[],sent:0};
+  saveAcct(a);set(SK,email);logEvent("clinic sign-up");renderDash();
+});
+$("loginForm").addEventListener("submit",function(e){e.preventDefault();
+  var email=$("liEmail").value.trim().toLowerCase(),a=accounts()[email];
+  if(!a||a.pass!==hash($("liPass").value)){$("authStatus").textContent="Email or password is wrong.";tab(true);$("authStatus").textContent="Email or password is wrong.";return;}
+  set(SK,email);renderDash();
+});
+$("logoutBtn").addEventListener("click",function(){localStorage.removeItem(SK);renderDash();});
+$("activateForm").addEventListener("submit",function(e){e.preventDefault();
+  var a=me();if(!a)return;
+  if($("actCode").value.trim().length<6){$("actStatus").textContent="Enter the activation code we emailed after Whop confirmed payment.";return;}
+  a.active=true;saveAcct(a);logEvent("dashboard unlocked");renderDash();
+});
+
+/* CSV */
+function parseCSV(text){text=text.replace(/^\uFEFF/,"");var rows=[],row=[],cur="",q=false,i,c;
+  for(i=0;i<text.length;i++){c=text[i];
+    if(q){if(c==='"'){if(text[i+1]==='"'){cur+='"';i++;}else q=false;}else cur+=c;}
+    else if(c==='"')q=true;else if(c===","){row.push(cur);cur="";}
+    else if(c==="\n"||c==="\r"){if(c==="\r"&&text[i+1]==="\n")i++;row.push(cur);cur="";if(row.length>1||row[0].trim())rows.push(row);row=[];}
+    else cur+=c;}
+  row.push(cur);if(row.length>1||row[0].trim())rows.push(row);return rows;}
+function parseDate(s){if(!s)return null;s=String(s).trim();var m=s.match(/^(\d{4})-(\d{1,2})-(\d{1,2})/);
+  if(m)return new Date(+m[1],+m[2]-1,+m[3]);
+  m=s.match(/^(\d{1,2})[\/\-](\d{1,2})[\/\-](\d{2,4})/);
+  if(m){var y=+m[3];if(y<100)y+=2000;return new Date(y,+m[1]-1,+m[2]);}
+  var d=new Date(s);return isNaN(d)?null:d;}
+function months(d,now){var m=(now.getFullYear()-d.getFullYear())*12+(now.getMonth()-d.getMonth());if(now.getDate()<d.getDate())m--;return m;}
+function col(headers,names){for(var i=0;i<headers.length;i++){var h=headers[i].toLowerCase().trim();
+  for(var j=0;j<names.length;j++)if(h===names[j]||h.indexOf(names[j])>-1)return i;}return -1;}
+$("acctPickBtn").addEventListener("click",function(){$("acctFile").click();});
+$("acctFile").addEventListener("change",function(e){var f=e.target.files[0];if(!f)return;
+  f.text().then(function(t){importCSV(t,f.name);});});
+function importCSV(text,name){
+  var a=me();if(!a)return;var rows=parseCSV(text);
+  if(rows.length<2){$("acctReport").innerHTML='<p class="error">That file needs a header row plus patient rows.</p>';return;}
+  var H=rows[0],ix={
+    id:col(H,["patient id","pet id","id"]),pet:col(H,["pet name","patient name","pet","patient"]),
+    owner:col(H,["owner name","client name","owner","client"]),email:col(H,["email"]),
+    lv:col(H,["last visit","last seen","visit date"]),due:col(H,["due date","vaccine due","next due","due"]),
+    status:col(H,["status"]),birth:col(H,["birth date","date of birth","dob"]),age:col(H,["age"]),
+    opt:col(H,["opted out","opt out","unsubscribed","do not contact"])};
+  function g(r,k){return ix[k]>-1?(r[ix[k]]||"").trim():"";}
+  var now=new Date(),seen={},rep={total:rows.length-1,dead:0,inactive:0,dup:0,opted:0,noDate:0,noEmail:0,kept:0},pets=[];
+  rows.slice(1).forEach(function(r){
+    var key=(g(r,"id")||g(r,"pet")+"|"+g(r,"email")).toLowerCase();
+    if(key&&key!=="|"){if(seen[key]){rep.dup++;return;}seen[key]=1;}
+    var st=g(r,"status").toLowerCase();
+    if(/deceased|dead|passed|euthan/.test(st)){rep.dead++;return;}
+    if(/inactive|archived/.test(st)){rep.inactive++;return;}
+    if(/opt|unsubscri|do not/.test(st)||/^(yes|y|true|1)$/i.test(g(r,"opt"))){rep.opted++;return;}
+    var lv=parseDate(g(r,"lv"));if(!lv){rep.noDate++;return;}
+    var bd=parseDate(g(r,"birth")),age=parseFloat(g(r,"age"));
+    var email=g(r,"email").toLowerCase();if(!email)rep.noEmail++;
+    pets.push({id:g(r,"id"),pet:g(r,"pet")||"(no name)",owner:g(r,"owner"),email:email,
+      months:months(lv,now),due:parseDate(g(r,"due"))?parseDate(g(r,"due")).toISOString().slice(0,10):"",
+      ageYears:bd?months(bd,now)/12:(isNaN(age)?null:age)});
+  });
+  rep.kept=pets.length;a.patients=pets;a.report=rep;a.reportName=name;saveAcct(a);
+  logEvent("clinic list uploaded",pets.length+" kept");renderDash();
+}
+function groupsOf(a){var now=new Date();return{
+  lapsed:{label:"14+ months overdue",pets:a.patients.filter(function(p){return p.months>=14;})},
+  due:{label:"Vaccines or due dates overdue",pets:a.patients.filter(function(p){return p.due&&new Date(p.due)<now;})},
+  senior:{label:"Seniors (8+ years)",pets:a.patients.filter(function(p){return p.ageYears!=null&&p.ageYears>=8;}),
+    missing:!a.patients.some(function(p){return p.ageYears!=null;})}};}
+
+/* message packs */
+var PACKS={
+ lapsed:[["We miss {pet} at {clinic}","Hi there,\n\nIt has been about {months} months since {pet} last visited {clinic}. We would love to see {pet} again for a check-up.\n\nReply to this email and we will find a time.\n\nWarmly,\nThe team at {clinic}"],
+ ["{pet} is due for a check-up","Hi there,\n\nPets age faster than we do. A check-up catches small problems early.\n\n{pet} has not visited {clinic} in about {months} months. Reply to book.\n\nWarmly,\nThe team at {clinic}"],
+ ["Last note about {pet}","Hi there,\n\nThis is our last note. If {pet} needs a check-up, {clinic} would be glad to help.\n\nWarmly,\nThe team at {clinic}"]],
+ due:[["{pet} is past due at {clinic}","Hi there,\n\n{pet} is past due for vaccines or care at {clinic}. Reply to this email and we will book a time.\n\nWarmly,\nThe team at {clinic}"],
+ ["A quick reminder for {pet}","Hi there,\n\n{pet} is still past due. Keeping vaccines current protects {pet} and other pets. Reply to book.\n\nWarmly,\nThe team at {clinic}"],
+ ["Last note: {pet} is past due","Hi there,\n\nThis is our last note about {pet} being past due at {clinic}. Reply if you would like a time.\n\nWarmly,\nThe team at {clinic}"]],
+ senior:[["A senior checkup for {pet}","Hi there,\n\nSenior pets do best with regular checkups. {pet} is due to see us at {clinic}. Reply and we will find a time.\n\nWarmly,\nThe team at {clinic}"],
+ ["Small changes matter for {pet}","Hi there,\n\nWeight, joints, teeth and bloodwork matter more as pets age. A senior checkup for {pet} at {clinic} can catch changes early.\n\nWarmly,\nThe team at {clinic}"],
+ ["Last note about {pet}'s senior checkup","Hi there,\n\nThis is our last note. If {pet} needs a senior checkup, {clinic} would be glad to help.\n\nWarmly,\nThe team at {clinic}"]]};
+var packLoaded="";
+function buildPack(key){
+  packLoaded=key;
+  $("campMsgs").innerHTML=PACKS[key].map(function(m,i){
+    return '<div class="msg-card"><h3>Message '+(i+1)+'</h3><p class="when">Day '+[0,7,21][i]+'</p>'+
+    '<label class="field"><span>Email subject</span><input type="text" class="c-subj" data-i="'+i+'" value="'+esc(m[0])+'"></label>'+
+    '<label class="field"><span>Email text</span><textarea class="c-body" data-i="'+i+'">'+esc(m[1])+'</textarea></label></div>';
+  }).join("");
+  document.querySelectorAll(".c-subj,.c-body").forEach(function(el){el.addEventListener("input",preview);});
+  preview();
+}
+function merge(t,p,a){return t.replace(/\{pet\}/g,p?p.pet:"{pet}").replace(/\{clinic\}/g,a?a.clinic:"{clinic}")
+  .replace(/\{months\}/g,p?String(p.months):"{months}");}
+function footer(a){return "\n\n—\n"+a.clinic+"\n"+a.postal+"\nUnsubscribe: [unsubscribe link] · Reply STOP and we will not email again.";}
+function preview(){
+  var a=me();if(!a||!document.querySelector(".c-subj"))return;
+  var g=groupsOf(a)[$("campGroup").value],p=g.pets[0];
+  var from=a.settings.domain?("hello@"+a.settings.domain):"Lapsely sending domain";
+  $("campPreview").textContent="Preview, message 1"+(p?" as "+p.pet+" would see it":" (upload a list to preview with a real pet)")+
+   "\nFrom: "+a.clinic+" <"+from+">\nReply-to: "+a.reply+
+   "\nSubject: "+merge(document.querySelector('.c-subj[data-i="0"]').value,p,a)+
+   "\n\n"+merge(document.querySelector('.c-body[data-i="0"]').value,p,a)+footer(a);
+}
+$("campGroup").addEventListener("change",function(){$("campPack").value=$("campGroup").value;buildPack($("campPack").value);});
+$("campPack").addEventListener("change",function(){buildPack($("campPack").value);});
+$("campApprove").addEventListener("change",function(){
+  $("queueBtn").disabled=!$("campApprove").checked;
+  $("queueStatus").textContent=$("campApprove").checked?"Approved. Press queue when ready.":"Tick “I approve” first. Nothing queues without it.";
+});
+$("queueBtn").addEventListener("click",function(){
+  var a=me();if(!a)return;
+  if(!$("campApprove").checked){$("queueStatus").textContent="Blocked. Tick “I approve” first.";return;}
+  var g=groupsOf(a)[$("campGroup").value];
+  var suppressed={};a.suppression.forEach(function(s){suppressed[s.email]=1;});
+  var seen={},recips=g.pets.filter(function(p){
+    if(!p.email||suppressed[p.email]||seen[p.email])return false;seen[p.email]=1;return true;});
+  if(!recips.length){$("queueStatus").textContent="No emailable pets in this group. Upload a list with emails first.";return;}
+  var cap=Math.max(1,+a.settings.cap||50),entries=[];
+  [0,7,21].forEach(function(day,step){recips.forEach(function(p,i){
+    entries.push({email:p.email,pet:p.pet,step:step+1,day:day+Math.floor(i/cap),status:"queued"});});});
+  var msgs=[0,1,2].map(function(i){return{subject:document.querySelector('.c-subj[data-i="'+i+'"]').value,
+    body:document.querySelector('.c-body[data-i="'+i+'"]').value};});
+  a.campaigns.unshift({id:Date.now(),group:g.label,pack:$("campPack").value,status:"queued",
+    recipients:recips.length,cap:cap,entries:entries,msgs:msgs,at:new Date().toISOString()});
+  saveAcct(a);logEvent("campaign approved",g.label);logEvent("campaign queued",entries.length+" emails");
+  $("campApprove").checked=false;$("queueBtn").disabled=true;
+  $("queueStatus").textContent="Queued: "+recips.length+" clients, up to 3 touches (day 0, 7, 21), cap "+cap+"/day. Sending activates when your Resend/Postmark key and verified domain are connected.";
+  renderDash();
+});
+
+/* settings */
+$("settingsForm").addEventListener("submit",function(e){e.preventDefault();var a=me();if(!a)return;
+  a.clinic=$("setClinic").value.trim()||a.clinic;a.reply=$("setReply").value.trim()||a.reply;
+  a.postal=$("setPostal").value.trim()||a.postal;
+  a.settings={provider:$("setProvider").value,domain:$("setDomain").value.trim(),
+    cap:Math.max(1,+$("setCap").value||50),keyConnected:!!$("setKey").value.trim()};
+  $("setKey").value="";saveAcct(a);
+  $("settingsStatus").textContent="Saved. Sending activates when a "+a.settings.provider+" key and verified domain are connected. Approved campaigns stay queued until then.";
+  renderDash();
+});
+
+/* replies + suppression */
+function tagOf(t){t=t.toLowerCase();
+  if(/\bstop\b|unsubscribe|remove me/.test(t))return"unsubscribe";
+  if(/book|appointment|yes|come in|schedule/.test(t))return"wants to book";return"other";}
+$("replyForm").addEventListener("submit",function(e){e.preventDefault();var a=me();if(!a)return;
+  var r={pet:$("repPet").value.trim(),email:$("repEmail").value.trim().toLowerCase(),
+    text:$("repText").value.trim(),tag:tagOf($("repText").value),at:new Date().toISOString(),booked:false};
+  a.replies.unshift(r);
+  if(r.tag==="unsubscribe"&&r.email&&!a.suppression.some(function(s){return s.email===r.email;}))
+    a.suppression.unshift({email:r.email,reason:"Replied STOP / unsubscribe"});
+  saveAcct(a);logEvent("reply received",r.tag);e.target.reset();renderDash();
+});
+$("suppForm").addEventListener("submit",function(e){e.preventDefault();var a=me();if(!a)return;
+  var email=$("suppEmail").value.trim().toLowerCase();
+  if(!a.suppression.some(function(s){return s.email===email;}))
+    a.suppression.unshift({email:email,reason:$("suppReason").value});
+  saveAcct(a);e.target.reset();renderDash();
+});
+$("copySmsBtn").addEventListener("click",function(){
+  var a=me(),t=$("smsDraft").value.replace(/\{clinic\}/g,a?a.clinic:"your clinic");
+  if(navigator.clipboard)navigator.clipboard.writeText(t);
+  $("copySmsBtn").textContent="Copied. Draft only, check consent first.";
+});
+
+/* delete all */
+$("deleteAllBtn").addEventListener("click",function(){
+  var a=me();if(a){var all=accounts();delete all[a.email];set(AK,all);}
+  [SK,EK,"bbv_visits","bbv_history","bbv_onboarding","bbv_clinic","lapsely_sync","lapsely_dfy"].forEach(function(k){localStorage.removeItem(k);});
+  renderDash();
+  var t=document.getElementById("toast");if(t){t.textContent="All your data on this device is deleted.";t.classList.add("show");}
+});
+
+/* DFY + auto-sync capture */
+var dfy=$("dfyForm");if(dfy)dfy.addEventListener("submit",function(e){e.preventDefault();
+  logEvent("Request Done-for-you");
+  set("lapsely_dfy",{clinic:$("dfyClinic").value,email:$("dfyEmail").value,note:$("dfyNote").value});
+  $("dfyStatus").textContent="Saved. Your email app will open, press send there to reach us. Pilot terms go in a written agreement.";
+  var body="Done-for-you request ($297/month, pilot terms in a written agreement)\nClinic: "+$("dfyClinic").value+"\nEmail: "+$("dfyEmail").value+"\n"+$("dfyNote").value;
+  var a=document.createElement("a");a.href="mailto:fabulousgreg575@gmail.com?subject="+encodeURIComponent("Lapsely Done-for-you request")+"&body="+encodeURIComponent(body);
+  document.body.appendChild(a);a.click();a.remove();
+});
+var sync=$("syncForm");if(sync)sync.addEventListener("submit",function(e){e.preventDefault();
+  set("lapsely_sync",{email:$("syncEmail").value,at:new Date().toISOString()});logEvent("auto-sync interest");
+  $("syncStatus").textContent="Saved on this device. Your email app will open, press send and we will write when auto-sync is ready.";
+  var a=document.createElement("a");a.href="mailto:fabulousgreg575@gmail.com?subject="+encodeURIComponent("Tell me when Lapsely auto-sync is ready")+"&body="+encodeURIComponent("Email: "+$("syncEmail").value);
+  document.body.appendChild(a);a.click();a.remove();
+});
+
+/* render */
+function renderEvents(a){
+  var el=$("eventList");if(!el)return;
+  el.innerHTML=(a.events&&a.events.length)?a.events.slice(0,20).map(function(ev){
+    return '<div class="list-row"><div class="row"><strong>'+esc(ev.name)+'</strong><span class="small">'+esc(ev.at.slice(0,10))+'</span></div>'+
+    (ev.detail?'<p class="small">'+esc(ev.detail)+'</p>':"")+"</div>";}).join("")
+    :'<p class="small">No events yet.</p>';
+}
+function renderDash(){
+  var a=me();
+  $("authBox").hidden=!!a;$("dashBox").hidden=!a;
+  if(!a)return;
+  $("dashTitle").textContent=a.clinic+" dashboard";
+  $("lockNote").hidden=!!a.active;$("dashMain").hidden=!a.active;
+  if(!a.active)return;
+  $("setClinic").value=a.clinic;$("setReply").value=a.reply;$("setPostal").value=a.postal;
+  $("setProvider").value=a.settings.provider||"Resend";$("setDomain").value=a.settings.domain||"";
+  $("setCap").value=a.settings.cap||50;
+  /* report + groups */
+  if(a.report){var r=a.report;
+    $("acctReport").innerHTML="<h3>Cleaning report</h3><table><tbody>"+
+    [["Rows in file",r.total],["Kept",r.kept],["Deceased removed",r.dead],["Inactive removed",r.inactive],
+     ["Duplicates removed",r.dup],["Opted out removed",r.opted],["Missing last-visit date",r.noDate],
+     ["Kept, but no email",r.noEmail]].map(function(x){
+      return "<tr><td>"+x[0]+'</td><td class="n num">'+(+x[1]).toLocaleString()+"</td></tr>";}).join("")+"</tbody></table>";
+  }else $("acctReport").innerHTML='<p class="small">No clinic list uploaded yet.</p>';
+  var gs=groupsOf(a),avg=Math.max(0,+$("campAvg").value||200);
+  var ranked=Object.keys(gs).map(function(k){return gs[k];}).sort(function(x,y){return y.pets.length-x.pets.length;});
+  $("acctGroups").innerHTML=ranked.map(function(g){
+    var ret=Math.round(g.pets.length*0.10);
+    return '<div class="group-card"><div class="n num">'+g.pets.length.toLocaleString()+'</div><h3 style="margin-top:8px">'+esc(g.label)+
+    '</h3><p class="small" style="margin-top:6px">'+(g.missing?"No age or birth date in your file.":
+    "About "+ret+" estimated returns · <strong>"+money(ret*avg)+"</strong> estimated dollars at 10%.")+"</p></div>";}).join("");
+  if(packLoaded!==$("campPack").value)buildPack($("campPack").value);else preview();
+  /* campaigns */
+  $("campaignList").innerHTML=a.campaigns.length?a.campaigns.map(function(c){
+    return '<div class="list-row"><div class="row"><strong>'+esc(c.group)+'</strong><span class="tag">'+esc(c.status)+'</span></div>'+
+    '<p class="small" style="margin-top:6px">'+c.recipients+" clients · "+c.entries.length+" queued emails · day 0/7/21 · cap "+c.cap+"/day</p>"+
+    '<div class="btn-row">'+
+    (c.status==="queued"?'<button class="btn ghost" data-camp="pause" data-id="'+c.id+'" type="button">Pause</button>':"")+
+    (c.status==="paused"?'<button class="btn ghost" data-camp="resume" data-id="'+c.id+'" type="button">Resume</button>':"")+
+    (c.status!=="cancelled"?'<button class="btn ghost" data-camp="cancel" data-id="'+c.id+'" type="button">Cancel campaign</button>':"")+
+    "</div></div>";}).join(""):'<p class="small">No campaigns yet.</p>';
+  document.querySelectorAll("[data-camp]").forEach(function(b){b.addEventListener("click",function(){
+    var ac=me(),c=ac.campaigns.filter(function(x){return x.id==b.getAttribute("data-id");})[0];if(!c)return;
+    c.status=b.getAttribute("data-camp")==="pause"?"paused":b.getAttribute("data-camp")==="resume"?"queued":"cancelled";
+    saveAcct(ac);logEvent("campaign "+c.status,c.group);renderDash();});});
+  /* replies */
+  $("replyList").innerHTML=a.replies.length?a.replies.map(function(r,i){
+    return '<div class="list-row"><div class="row"><strong>'+esc(r.pet)+'</strong><span class="tag">'+esc(r.tag)+'</span></div>'+
+    '<p style="margin-top:6px">'+esc(r.text)+'</p><p class="small">'+esc(r.email||"")+" · "+esc(r.at.slice(0,10))+"</p>"+
+    (r.booked?'<p class="small"><strong>Booked.</strong> Revenue logged.</p>':
+    '<div class="btn-row"><input type="number" min="0" placeholder="Visit revenue $" id="rev-'+i+'" style="max-width:180px">'+
+    '<button class="btn ghost" data-book="'+i+'" type="button">Mark as booked</button>'+
+    (a.reply?'<a class="btn ghost" href="mailto:'+esc(a.reply)+'?subject='+encodeURIComponent("Lapsely reply: "+r.pet)+'&body='+encodeURIComponent(r.text)+'">Forward to reply-to</a>':"")+"</div>")+
+    "</div>";}).join(""):'<p class="small">No replies yet.</p>';
+  document.querySelectorAll("[data-book]").forEach(function(b){b.addEventListener("click",function(){
+    var ac=me(),i=+b.getAttribute("data-book"),r=ac.replies[i];if(!r)return;
+    var rev=Math.max(0,+($("rev-"+i).value)||0);r.booked=true;
+    ac.visits.unshift({pet:r.pet,revenue:rev,at:new Date().toISOString()});
+    saveAcct(ac);logEvent("visit booked",money(rev));renderDash();});});
+  /* suppression */
+  $("suppList").innerHTML=a.suppression.length?a.suppression.map(function(s){
+    return '<div class="list-row"><div class="row"><strong>'+esc(s.email)+'</strong><span class="tag">'+esc(s.reason)+"</span></div></div>";}).join("")
+    :'<p class="small">No suppressed addresses.</p>';
+  /* money */
+  var ym=new Date().toISOString().slice(0,7);
+  var visits=a.visits.filter(function(v){return v.at.slice(0,7)===ym;});
+  var rev=visits.reduce(function(s,v){return s+(+v.revenue||0);},0);
+  var queued=a.campaigns.filter(function(c){return c.status==="queued";})
+    .reduce(function(s,c){return s+c.entries.length;},0);
+  $("mSent").textContent=a.sent||0;$("mQueued").textContent=queued.toLocaleString();
+  $("mReplies").textContent=a.replies.filter(function(r){return r.at.slice(0,7)===ym;}).length;
+  $("mBooked").textContent=visits.length;$("mRevenue").textContent=money(rev);
+  $("mReturn").innerHTML="Recovered <strong>"+money(rev)+"</strong> this month vs the $127 fee. "+
+    (rev>=127?"You are "+money(rev-127)+" ahead.":"You need "+money(127-rev)+" more to cover it.");
+  var badge=$("mPaid");badge.textContent=rev>=127?"Paid for itself":"Not yet";
+  badge.className="paid-badge"+(rev>=127?" yes":"");
+  renderEvents(a);
+}
+$("campAvg").addEventListener("input",function(){if(me()&&me().active)renderDash();});
+renderDash();
 })();
 </script>
 </body>
